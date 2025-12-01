@@ -65,19 +65,19 @@ namespace Scraft
             miningTechnology = registerResearchPoint("miningTechnology", 5, smallShips, new Block[] { bm.drillCore, bm.gearSet, bm.woodCargohold });
             powerGenerationTechnology = registerResearchPoint("powerGenerationTechnology", 15, smallShips, new Block[] { bm.generator, bm.battery, bm.copper, bm.winding });
             primarySubmersible = registerResearchPoint("primarySubmersible", 5, smallShips, new Block[] { bm.pump, bm.valve, bm.steel, bm.cargohold });            
-            smeltingPreliminary = registerResearchPoint("smeltingPreliminary", 25, miningTechnology, new Block[] { bm.stoneFurnace, bm.sulfur, bm.sulphuricAcid, bm.sulfurDioxide, bm.fineSteel });
+            smeltingPreliminary = registerResearchPoint("smeltingPreliminary", 25, miningTechnology, new Block[] { bm.stoneFurnace, bm.sulfur, bm.sulphuricAcid, bm.sulfurDioxide, bm.fineSteel, bm.lead });
            
             shipFoundation = registerResearchPoint("shipFoundation", 110, primarySubmersible, new Block[] { bm.dieselEngine, bm.dieselGenerator, bm.diesel, bm.propeller, bm.sidePropeller });
             deepExploration = registerResearchPoint("deepExploration", 180, primarySubmersible, new Block[] { bm.advPump, bm.terrainSonar, bm.searchlight, bm.thermometer });
 
             motorPreliminary = registerResearchPoint("motorPreliminary", 75, powerGenerationTechnology, new Block[] { bm.smallElectorEngine });
 
-            refinementPreliminary = registerResearchPoint("refinementPreliminary", 150, smeltingPreliminary, new Block[] { bm.grinder, bm.itemExtractor, bm.itemDepositor, bm.coarseIronOre, bm.coarseCopperOre, bm.coarseSulfurOre, bm.dinas });
+            refinementPreliminary = registerResearchPoint("refinementPreliminary", 150, smeltingPreliminary, new Block[] { bm.grinder, bm.itemExtractor, bm.itemDepositor, bm.coarseIronOre, bm.coarseCopperOre, bm.coarseSulfurOre, bm.coarseLeadOre, bm.dinas });
             materialScience = registerResearchPoint("materialScience", 75, smeltingPreliminary, new Block[] { bm.silicon, bm.siliconCarbide, bm.charcoal, bm.semiconductor, bm.circuitBoard, bm.asphalt , bm.coalDiansMixture});
 
             advancedMachinery = registerResearchPoint("advancedMachinery", 210, refinementPreliminary, new Block[] { bm.ironFurnace, bm.electorHeater, bm.vacuumPump });            
             highTemperatureSmelting = registerResearchPoint("highTemperatureSmelting", 550, advancedMachinery, new Block[] { bm.steelFurnace, bm.temperatureInfraredSensor, bm.advElectorHeater});
-            centrifugalTechnology = registerResearchPoint("centrifugalTechnology", 710, highTemperatureSmelting, new Block[] { bm.centrifuge, bm.fineIronOre, bm.fineCopperOre, bm.fineSulfurOre, bm.ironPowder, bm.copperPowder, bm.sulfurPowder, bm.uraniumPowder, bm.coalPowder, bm.sulfurPowder });
+            centrifugalTechnology = registerResearchPoint("centrifugalTechnology", 710, highTemperatureSmelting, new Block[] { bm.centrifuge, bm.fineIronOre, bm.fineCopperOre, bm.fineSulfurOre, bm.fineLeadOre, bm.ironPowder, bm.copperPowder, bm.sulfurPowder, bm.uraniumPowder, bm.coalPowder, bm.sulfurPowder });
             electrolysisTechnology = registerResearchPoint("electrolysisTechnology", 750, advancedMachinery, new Block[] { bm.electrolyser, bm.refrigerator,  bm.hydrogen, bm.chlorine, bm.distilledWater });
             smeltingAutomationTechnology = registerResearchPoint("smeltingAutomationTechnology", 355, refinementPreliminary, new Block[] { bm.conveyor, bm.conveyorCorner, bm.transfer, bm.crane, bm.pushCrane , bm.machineBattery, bm.goodsSensor});
           
